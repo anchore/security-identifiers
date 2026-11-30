@@ -12,6 +12,7 @@ allocated = 2026-07-20T04:58:57.744951Z
   openeuler = ["OESA-2026-3193", "openEuler-SA-2026-3193"]
   amazonlinux = ["ALAS2-2026-3858", "ALAS2023-2026-2049"]
   redhat = [
+    "RHSA-2026:104682",
     "RHSA-2026:104683",
     "RHSA-2026:57637",
     "RHSA-2026:57638",
@@ -24,7 +25,13 @@ allocated = 2026-07-20T04:58:57.744951Z
     "RHSA-2026:59198",
     "RHSA-2026:60353",
   ]
-  almalinux = ["ALSA-2026:58561", "ALSA-2026:58562", "ALSA-2026:58952"]
+  almalinux = [
+    "ALSA-2026:104682",
+    "ALSA-2026:104683",
+    "ALSA-2026:58561",
+    "ALSA-2026:58562",
+    "ALSA-2026:58952",
+  ]
   oraclelinux = ["ELSA-2026-58561", "ELSA-2026-58562", "ELSA-2026-58952"]
   ubuntu = ["USN-8751-1", "USN-8751-2"]
   debian = ["DLA-4780-1"]
