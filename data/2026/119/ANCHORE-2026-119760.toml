@@ -24,7 +24,12 @@ allocated = 2026-11-11T11:24:33.039288Z
   enisa = ["EUVD-2026-125337"]
   github = ["GHSA-qx5f-67rm-5vcw"]
   fedora_epel = ["FEDORA-EPEL-2026-48f5805bf3"]
-  redhat = ["RHSA-2026:104963", "RHSA-2026:105009"]
+  redhat = [
+    "RHSA-2026:104764",
+    "RHSA-2026:104765",
+    "RHSA-2026:104963",
+    "RHSA-2026:105009",
+  ]
   openeuler = [
     "OESA-2026-5078",
     "OESA-2026-5079",
@@ -43,3 +48,4 @@ allocated = 2026-11-11T11:24:33.039288Z
     "openEuler-SA-2026-5251",
     "openEuler-SA-2026-5252",
   ]
+  almalinux = ["ALSA-2026:104963", "ALSA-2026:105009"]
