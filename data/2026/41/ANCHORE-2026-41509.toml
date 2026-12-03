@@ -31,6 +31,7 @@ allocated = 2026-06-19T05:28:35.962590Z
   chainguard = ["CGA-28jh-ww24-vmmh"]
   amazonlinux = ["ALAS2023-2026-1915"]
   redhat = [
+    "RHSA-2026:107541",
     "RHSA-2026:35453",
     "RHSA-2026:55679",
     "RHSA-2026:55772",
@@ -44,6 +45,11 @@ allocated = 2026-06-19T05:28:35.962590Z
     "RHSA-2026:55862",
   ]
   openeuler = ["OESA-2026-2794", "openEuler-SA-2026-2794"]
-  almalinux = ["ALSA-2026:55679", "ALSA-2026:55772", "ALSA-2026:55859"]
+  almalinux = [
+    "ALSA-2026:107541",
+    "ALSA-2026:55679",
+    "ALSA-2026:55772",
+    "ALSA-2026:55859",
+  ]
   oraclelinux = ["ELSA-2026-55679", "ELSA-2026-55772", "ELSA-2026-55859"]
   debian = ["DSA-6638-1"]
