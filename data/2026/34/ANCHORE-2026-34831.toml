@@ -1,11 +1,12 @@
 [security]
 id = "ANCHORE-2026-34831"
 allocated = 2026-05-29T05:18:44.213095Z
+duplicates = ["ANCHORE-2026-45891"]
 
   [security.aliases]
-  cve = ["CVE-2026-46636"]
-  gcve = ["GCVE-0-2026-46636"]
+  cve = ["CVE-2026-46636", "CVE-2026-49981"]
+  gcve = ["GCVE-0-2026-46636", "GCVE-0-2026-49981"]
   debian = ["DSA-6311-1"]
-  enisa = ["EUVD-2026-71779"]
-  echo = ["ECHO-bcc0-8fff-395f"]
+  enisa = ["EUVD-2026-44510", "EUVD-2026-71779"]
+  echo = ["ECHO-b241-a73d-d919", "ECHO-bcc0-8fff-395f"]
   github = ["GHSA-529h-vh3j-85hq"]
