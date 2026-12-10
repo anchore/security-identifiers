@@ -7,7 +7,11 @@ allocated = 2026-09-17T04:19:05.862274Z
   gcve = ["GCVE-0-2026-89957"]
   enisa = ["EUVD-2026-80557"]
   github = ["GHSA-pgcj-5wj3-jcmr"]
-  opensuse = ["openSUSE-SU-2026:11880-1", "openSUSE-SU-2026:22485-1"]
+  opensuse = [
+    "openSUSE-SU-2026:11880-1",
+    "openSUSE-SU-2026:22485-1",
+    "openSUSE-SU-2026:22580-1",
+  ]
   debian = ["DLA-4817-1", "DLA-4841-1", "DSA-6528-1"]
   ubuntu = [
     "USN-8959-1",
@@ -41,6 +45,6 @@ allocated = 2026-09-17T04:19:05.862274Z
     "SUSE-SU-2026:25094-1",
     "SUSE-SU-2026:5369-1",
   ]
-  almalinux = ["ALSA-2026:109164"]
+  almalinux = ["ALSA-2026:109164", "ALSA-2026:109533"]
   redhat = ["RHSA-2026:109164", "RHSA-2026:109533"]
   oraclelinux = ["ELSA-2026-109164"]
