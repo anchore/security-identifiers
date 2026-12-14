@@ -6,7 +6,11 @@ allocated = 2026-10-09T18:23:38.029060Z
   cve = ["CVE-2026-102554"]
   gcve = ["GCVE-0-2026-102554"]
   enisa = ["EUVD-2026-95889"]
-  opensuse = ["openSUSE-SU-2026:12109-1", "openSUSE-SU-2026:22143-1"]
+  opensuse = [
+    "openSUSE-SU-2026:12109-1",
+    "openSUSE-SU-2026:22143-1",
+    "openSUSE-SU-2026:22707-1",
+  ]
   suse = [
     "SUSE-CU-2026:14684-1",
     "SUSE-CU-2026:14700-1",
@@ -57,5 +61,10 @@ allocated = 2026-10-09T18:23:38.029060Z
     "ALSA-2026:98498",
     "ALSA-2026:98602",
   ]
-  oraclelinux = ["ELSA-2026-106115", "ELSA-2026-98498", "ELSA-2026-98602"]
+  oraclelinux = [
+    "ELSA-2026-106115",
+    "ELSA-2026-110596",
+    "ELSA-2026-98498",
+    "ELSA-2026-98602",
+  ]
   ubuntu = ["USN-9206-1"]

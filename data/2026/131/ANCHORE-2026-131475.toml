@@ -10,10 +10,16 @@ allocated = 2026-11-30T18:28:51.326354Z
   debian = ["DLA-4961-1", "DLA-4974-1"]
   amazonlinux = [
     "ALAS2023-2026-3593",
+    "ALAS2023-2026-3613",
     "ALAS2KERNEL-5.10-2026-142",
     "ALAS2KERNEL-5.15-2026-124",
   ]
   oraclelinux = ["ELSA-2026-110464", "ELSA-2026-500716", "ELSA-2026-500717"]
-  redhat = ["RHSA-2026:110464"]
-  almalinux = ["ALSA-2026:110464"]
+  redhat = [
+    "RHSA-2026:110464",
+    "RHSA-2026:113742",
+    "RHSA-2026:113743",
+    "RHSA-2026:113744",
+  ]
+  almalinux = ["ALSA-2026:110464", "ALSA-2026:113742"]
   ubuntu = ["USN-9765-1", "USN-9766-1"]
