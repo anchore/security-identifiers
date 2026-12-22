@@ -8,7 +8,12 @@ allocated = 2026-12-03T11:36:00.261968Z
   enisa = ["EUVD-2026-142935"]
   github = ["GHSA-7qx6-m4fx-vcv2"]
   debian = ["DLA-4974-1", "DLA-4989-1", "DSA-6688-1"]
-  redhat = ["RHSA-2026:117765"]
-  almalinux = ["ALSA-2026:117765"]
+  redhat = [
+    "RHSA-2026:117765",
+    "RHSA-2026:120186",
+    "RHSA-2026:120187",
+    "RHSA-2026:120680",
+  ]
+  almalinux = ["ALSA-2026:117765", "ALSA-2026:120187"]
   opensuse = ["openSUSE-SU-2026:12857-1"]
   oraclelinux = ["ELSA-2026-117765"]
