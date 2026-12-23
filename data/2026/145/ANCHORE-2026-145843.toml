@@ -11,7 +11,12 @@ allocated = 2026-12-16T04:33:12.205553Z
   amazonlinux = ["ALAS2023-2026-3631"]
   echo = ["ECHO-b19b-cfe1-178c"]
   ubuntu = ["USN-9867-1"]
-  redhat = ["RHSA-2026:117530", "RHSA-2026:118837", "RHSA-2026:121299"]
+  redhat = [
+    "RHSA-2026:117530",
+    "RHSA-2026:118837",
+    "RHSA-2026:121299",
+    "RHSA-2026:121604",
+  ]
   suse = [
     "SUSE-CU-2026:16294-1",
     "SUSE-CU-2026:16295-1",
@@ -21,7 +26,7 @@ allocated = 2026-12-16T04:33:12.205553Z
     "SUSE-SU-2026:6153-1",
     "SUSE-SU-2026:6155-1",
   ]
-  opensuse = ["openSUSE-SU-2026:23047-1"]
+  opensuse = ["openSUSE-SU-2026:12916-1", "openSUSE-SU-2026:23047-1"]
   oraclelinux = ["ELSA-2026-118837"]
   fedora = ["FEDORA-2026-6b1e6c7c9e", "FEDORA-2026-a14ab01c47"]
   almalinux = ["ALSA-2026:118837", "ALSA-2026:121299"]
