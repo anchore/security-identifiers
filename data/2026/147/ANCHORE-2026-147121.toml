@@ -7,8 +7,13 @@ allocated = 2026-12-16T18:31:38.269112Z
   gcve = ["GCVE-0-2026-146213"]
   enisa = ["EUVD-2026-158572"]
   github = ["GHSA-w5xv-c6v3-4xhr"]
-  debian = ["DLA-4991-1"]
-  almalinux = ["ALSA-2026:120186", "ALSA-2026:120187", "ALSA-2026:121034"]
+  debian = ["DLA-4991-1", "DLA-5006-1"]
+  almalinux = [
+    "ALSA-2026:120186",
+    "ALSA-2026:120187",
+    "ALSA-2026:120680",
+    "ALSA-2026:121034",
+  ]
   redhat = [
     "RHSA-2026:120186",
     "RHSA-2026:120187",
@@ -16,3 +21,4 @@ allocated = 2026-12-16T18:31:38.269112Z
     "RHSA-2026:121034",
   ]
   oraclelinux = ["ELSA-2026-120187", "ELSA-2026-120680"]
+  opensuse = ["openSUSE-SU-2026:12929-1"]
